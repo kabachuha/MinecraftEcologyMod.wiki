@@ -1,4 +1,4 @@
-### Console commands in the mod
+# Console commands in the mod
 
 To help you to debugging/developing the mod or to add some tile entities there are some commands in the mod.
 
@@ -10,7 +10,7 @@ To help you to debugging/developing the mod or to add some tile entities there a
 
 **/testCCPM** gives you the "Test wand", which can be used to discover the tile entity id by clicking them.
 
-# Commands to interact with the mod's configuration
+### Commands to interact with the mod's configuration
 
 **/addTile <pollutionAmount>** adds a tile entity under you to the configuration. pollutionAmount is amount of pollution, which machine will produce.
 
