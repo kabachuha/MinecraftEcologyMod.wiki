@@ -1,5 +1,7 @@
 # Energy Cells
 
+## Warning! The article is outdated for MC1.11+ mod versions 
+
 There are some blocks in Ecology Mod called "Energy Cells".
 They are used to provide power for the Ecology Mod's machinery.
 
