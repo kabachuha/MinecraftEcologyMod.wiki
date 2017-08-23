@@ -21,7 +21,21 @@ _If [dimension] is undefined PollutionManager will be loaded for the sender's di
 7. **/getTileEntityID [x] [y] [z]** Get the TileEntity ID from the defined coordinates, prints it to the chat, and puts it into the clipboard.
 _If [x], [y] and [z] are undefined the block beneath the sender will be used._
 
+8. **/TEPollutionConfig [ADD|REMOVE|SAVE|LOAD|GET] [tileId] ([air] [water] [soil])** Command to interact with TEPollutionConfig. (you can get tileId using /getTileEntityID)  
+
+Use /TEPollutionConfig ADD [tileId] [air] [water] [soil] to add the defined pollution information to the TEPollutionConfig.  
+
+Use /TEPollutionConfig REMOVE [tileId] to remove pollution information about the defined tile entity from the TEPollutionConfig.  
+
+SAVE and LOAD saves and loads the TEPollutionConfig respectively.  
+
+GET [tileId] prints the pollution information about the tile to the chat.
+
   
+
+***
+
+***
 
 ## Old versions (1.8-)
 
@@ -37,5 +51,5 @@ _If [x], [y] and [z] are undefined the block beneath the sender will be used._
 
 **/removeTile [id]** removes a tile from configuration.
 
-**/saveEcologyModCfg** saves all changes, you made in the configuration. You can send changed config(PollutionConfig.json in config folder) to me if you want.
+**/saveEcologyModCfg** saves all changes, you made in the configuration.
 
