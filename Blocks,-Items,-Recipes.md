@@ -4,7 +4,7 @@
 
 ## Main Items/Blocks
 
-## Filter
+## Pollution Filter
 
 Filter is a block which works every WorldProcessingThread run reducing pollution _emmited from adjacent blocks_. The filter uses RF/Forge energy and works only if it has enough energy. The redution factor is configurable.
 
@@ -12,9 +12,9 @@ Filter is a block which works every WorldProcessingThread run reducing pollution
 
 ![Filter dropped on the ground](https://raw.githubusercontent.com/Artem226/MinecraftEcologyMod/1.11/wiki_resources/filter_item.png)
 
-## Advanced Filter
+## Advanced Pollution Filter
 
-Advanced Filter is a block which works every 5(configurable) seconds reducing _the chunk_ pollution and converting it to **Concentrated Pollution** ( a gaseous fluid). The filter uses RF/Forge energy and should receive Redstone signal to work and should have empty space in its internal fluid tank. Delay, redution and energy usage is configurable.
+Advanced Filter is a block which works every 5(configurable) seconds reducing _the chunk_ pollution and converting it to **Concentrated Pollution** ( a gaseous fluid). The filter uses RF/Forge energy and should receive redstone signal to work and should have empty space in its internal fluid tank. Delay, pollution redution, and energy usage are configurable.
 
 The fluid is being pushed to the nearby water tanks.
 
@@ -22,9 +22,31 @@ The fluid is being pushed to the nearby water tanks.
 
 ![Advanced Filter dropped on the ground](https://raw.githubusercontent.com/Artem226/MinecraftEcologyMod/1.11/wiki_resources/advanced_filter_item.png)
 
+## Pollution Analyzer
+
+Pollution Analyzer is a block which analyzes the pollution around it and computes active pollution effects. Use the "Analyze Chunk" button in its GUI to make an analysis. However, it requires a lot of RF/Forge energy.
+
+Analyzer stores the last analysis data and when it was done.
+
+**Analyzer does not update automatically! So, use the GUI.**
+
+![Pollution Analyzer](https://raw.githubusercontent.com/Artem226/MinecraftEcologyMod/1.11/wiki_resources/analyzer.png)
+
+![Pollution Analyzer dropped on the ground](https://raw.githubusercontent.com/Artem226/MinecraftEcologyMod/1.11/wiki_resources/analyzer_item.png)
+
+### The Analyzer GUI
+
+GUI when an Analyzer has no data yet.
+
+![Pollution Analyzer Gui Inactive](https://raw.githubusercontent.com/Artem226/MinecraftEcologyMod/1.11/wiki_resources/analyzer_gui_inactive.png)
+
+GUI when an Analyzer has data to be displayed.
+
+![Pollution Analyzer Gui Active](https://raw.githubusercontent.com/Artem226/MinecraftEcologyMod/1.11/wiki_resources/analyzer_gui_active.png)
+
 ## Respirator
 
-Respirator protects the player from smog and other polluted air effects. It consumes Air Filter Cores to work.
+Respirator protects the player from smog and other polluted air effects. Requires Air Filter Core to work.
 
 ![Respirator](https://raw.githubusercontent.com/Artem226/MinecraftEcologyMod/1.11/wiki_resources/respirator.png)
 
