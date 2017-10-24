@@ -5,6 +5,8 @@ EcologyMod adds an environmental pollution system to Minecraft.
 
 It consists mainly of PollutionManager and WorldProcessingThread. PollutionManager stores and processes(including diffusion) pollution information. WorldProcessingThread is a thread which processes world chunks, calculating their pollution and handles all pollution emissions.
 
+_Warning! The pollution system by default is enabled only for the dimension 0 (Overworld). To activate it for other dimensions, add their indices to "allowedDimensions" property in the EcologyMod config (configs/ecomod.cfg)_
+
 ***
 So, in the PollutionManager all chunks have a property called PollutionData which consist of 3 parameters: air, water, soil. They define pollution level of the chunk.
 
