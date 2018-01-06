@@ -4,7 +4,13 @@
 
 The great way to interact with EcologyMod is EcomodAPI. 
 
-[ecomod.api.*](https://github.com/Artem226/MinecraftEcologyMod/tree/1.11/src/main/java/ecomod/api)
+**1.12.2** - [ecomod.api.*](https://github.com/Artem226/MinecraftEcologyMod/tree/1.12/src/main/java/ecomod/api)
+
+**1.11.2** - [ecomod.api.*](https://github.com/Artem226/MinecraftEcologyMod/tree/1.11/src/main/java/ecomod/api)
+
+**1.10.2** - [ecomod.api.*](https://github.com/Artem226/MinecraftEcologyMod/tree/1.10/src/main/java/ecomod/api)
+
+**1.7.10** - [ecomod.api.*](https://github.com/Artem226/MinecraftEcologyMod/tree/master/src/main/java/ecomod/api)
 
 It allows you to interact with PollutionManagers, Blocks, Items and other stuff.
 
@@ -61,6 +67,6 @@ To make a pollution effect you have to create your own effect behavior (using, f
 
  ***
 
- If you want to enhance the original mod by adding new pollution effect, add the effect information to the [main effects config](https://github.com/Artem226/MinecraftEcologyMod/blob/1.11/PollutionEffects.json) and send your effect behavior via the [Pull Request](https://github.com/Artem226/MinecraftEcologyMod/pulls).
+ If you want to enhance the original mod by adding new pollution effect, add the effect information to the [main effects config](https://github.com/Artem226/MinecraftEcologyMod/blob/1.12/PollutionEffects.json) and send your effect behavior via the [Pull Request](https://github.com/Artem226/MinecraftEcologyMod/pulls).
 
  ***
