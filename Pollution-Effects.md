@@ -23,7 +23,15 @@ PollutionEffectsConfig is located at (minecraft_location)/config/ecomod/Pollutio
 6. triggerring_pollution
 
 The default list of pollution effects can be found at:
-[https://github.com/Artem226/MinecraftEcologyMod/blob/1.11/PollutionEffects.json](https://github.com/Artem226/MinecraftEcologyMod/blob/1.11/PollutionEffects.json)
+
+**1.12** - [https://github.com/Artem226/MinecraftEcologyMod/blob/1.12/PollutionEffects.json](https://github.com/Artem226/MinecraftEcologyMod/blob/1.11/PollutionEffects.json)
+
+**1.11** - [https://github.com/Artem226/MinecraftEcologyMod/blob/1.11/PollutionEffects.json](https://github.com/Artem226/MinecraftEcologyMod/blob/1.11/PollutionEffects.json)
+
+**1.10** - [https://github.com/Artem226/MinecraftEcologyMod/blob/1.10/PollutionEffects.json](https://github.com/Artem226/MinecraftEcologyMod/blob/1.10/PollutionEffects.json)
+
+**1.7** - [https://github.com/Artem226/MinecraftEcologyMod/blob/master/PollutionEffects.json](https://github.com/Artem226/MinecraftEcologyMod/blob/master/PollutionEffects.json)
+
 ***
 
 ## Default Effects
